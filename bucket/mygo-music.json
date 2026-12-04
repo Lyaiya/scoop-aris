@@ -62,9 +62,7 @@
             "}"
         ]
     },
-    "checkver": {
-        "github": "https://github.com/egoist/mygo-music"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {

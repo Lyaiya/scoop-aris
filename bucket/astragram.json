@@ -21,9 +21,7 @@
         ]
     ],
     "persist": "tdata",
-    "checkver": {
-        "github": "https://api.github.com/repos/Kindness-Net/AstraGram-Desktop/releases/latest"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {

@@ -74,9 +74,7 @@
             "}"
         ]
     },
-    "checkver": {
-        "github": "https://github.com/ZToolsCenter/ZTools"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
