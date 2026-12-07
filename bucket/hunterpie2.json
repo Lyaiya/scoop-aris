@@ -22,10 +22,6 @@
     },
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/HunterPie/HunterPie/releases/download/v$version/$version.zip",
-        "hash": {
-            "url": "https://api.github.com/repos/HunterPie/HunterPie/releases/latest",
-            "jsonpath": "$.assets[0].digest"
-        }
+        "url": "https://github.com/HunterPie/HunterPie/releases/download/v$version/$version.zip"
     }
 }

@@ -71,10 +71,6 @@
             "arm64": {
                 "url": "https://github.com/egoist/mygo-music/releases/download/v$version/mygo-music-$version-windows-arm64.tar.gz"
             }
-        },
-        "hash": {
-            "url": "https://github.com/egoist/mygo-music/releases/download/v$version/SHA256SUMS",
-            "regex": "$sha256\\s+$basename"
         }
     }
 }
